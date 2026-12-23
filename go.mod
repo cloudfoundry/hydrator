@@ -3,11 +3,11 @@ module code.cloudfoundry.org/hydrator
 go 1.27.0
 
 require (
-	code.cloudfoundry.org/archiver v0.100.0
+	code.cloudfoundry.org/archiver v0.101.0
 	github.com/Microsoft/hcsshim v0.15.0
 	github.com/google/go-containerregistry v0.22.1
-	github.com/onsi/ginkgo/v2 v2.38.0
-	github.com/onsi/gomega v1.45.1
+	github.com/onsi/ginkgo/v2 v2.40.1
+	github.com/onsi/gomega v1.47.3
 	github.com/opencontainers/go-digest v1.0.0
 	github.com/opencontainers/image-spec v1.1.1
 	github.com/opencontainers/runtime-spec v1.3.0
